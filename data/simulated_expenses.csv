@@ -1,0 +1,127 @@
+date,category,amount,note
+2026-06-01,food,309.54,groceries
+2026-06-01,food,307.76,snacks
+2026-06-03,travel,28.34,bus pass
+2026-06-03,food,260.71,snacks
+2026-06-03,bills,1593.39,rent
+2026-06-05,shopping,862.92,electronics
+2026-06-05,travel,97.89,auto/cab
+2026-06-06,shopping,576.35,electronics
+2026-06-07,other,181.57,misc
+2026-06-08,food,346.62,snacks
+2026-06-09,bills,1513.52,electricity
+2026-06-10,food,152.61,snacks
+2026-06-11,shopping,1086.4,clothes
+2026-06-12,food,151.29,lunch
+2026-06-12,other,435.91,medicine
+2026-06-13,travel,253.55,bus pass
+2026-06-13,travel,78.66,fuel
+2026-06-14,other,331.06,stationery
+2026-06-14,travel,88.55,metro
+2026-06-14,travel,297.07,bus pass
+2026-06-15,food,318.91,lunch
+2026-06-15,food,61.24,coffee
+2026-06-16,food,123.84,snacks
+2026-06-17,food,279.4,dinner with friends
+2026-06-17,other,328.57,stationery
+2026-06-18,food,310.75,snacks
+2026-06-19,shopping,699.81,gift
+2026-06-20,food,399.14,snacks
+2026-06-20,travel,231.62,auto/cab
+2026-06-21,shopping,1208.91,gift
+2026-06-22,food,183.57,dinner with friends
+2026-06-22,travel,291.9,auto/cab
+2026-06-23,shopping,1054.39,amazon order
+2026-06-23,bills,812.32,wifi
+2026-06-24,food,51.14,coffee
+2026-06-25,bills,1113.83,electricity
+2026-06-25,other,163.25,stationery
+2026-06-27,bills,1170.88,electricity
+2026-06-27,shopping,784.05,clothes
+2026-06-28,other,419.2,subscription
+2026-06-28,food,134.31,snacks
+2026-07-01,travel,39.38,bus pass
+2026-07-01,food,216.35,snacks
+2026-07-03,travel,189.85,bus pass
+2026-07-03,bills,2452.0,rent
+2026-07-04,bills,1441.76,wifi
+2026-07-04,travel,208.07,fuel
+2026-07-04,travel,164.92,auto/cab
+2026-07-05,food,168.33,snacks
+2026-07-06,food,127.08,lunch
+2026-07-06,shopping,182.42,clothes
+2026-07-08,food,133.3,dinner with friends
+2026-07-10,food,377.43,snacks
+2026-07-10,shopping,440.2,gift
+2026-07-11,food,83.93,dinner with friends
+2026-07-11,travel,135.11,auto/cab
+2026-07-12,shopping,1004.65,clothes
+2026-07-12,travel,115.0,auto/cab
+2026-07-12,food,116.57,dinner with friends
+2026-07-14,food,211.92,lunch
+2026-07-15,bills,1740.74,electricity
+2026-07-17,other,421.29,misc
+2026-07-17,other,427.37,stationery
+2026-07-18,travel,79.85,metro
+2026-07-18,other,99.03,misc
+2026-07-19,food,324.42,dinner with friends
+2026-07-19,food,293.81,snacks
+2026-07-20,shopping,316.72,amazon order
+2026-07-20,food,70.47,snacks
+2026-07-22,food,67.55,dinner with friends
+2026-07-22,travel,258.76,bus pass
+2026-07-24,food,115.04,snacks
+2026-07-24,food,351.64,dinner with friends
+2026-07-25,other,293.44,misc
+2026-07-26,food,280.08,snacks
+2026-07-26,travel,281.72,bus pass
+2026-07-26,shopping,539.86,amazon order
+2026-07-27,food,275.93,dinner with friends
+2026-07-28,other,469.15,misc
+2026-07-29,shopping,888.19,clothes
+2026-07-31,food,142.82,coffee
+2026-07-31,other,442.05,subscription
+2026-08-01,food,341.81,coffee
+2026-08-01,shopping,1482.13,clothes
+2026-08-02,bills,738.88,electricity
+2026-08-02,other,84.46,misc
+2026-08-02,other,376.36,stationery
+2026-08-02,bills,1734.87,rent
+2026-08-03,food,123.72,coffee
+2026-08-05,shopping,469.58,gift
+2026-08-05,food,367.86,lunch
+2026-08-07,travel,97.47,auto/cab
+2026-08-07,food,95.79,coffee
+2026-08-08,shopping,872.35,gift
+2026-08-09,food,76.34,groceries
+2026-08-09,travel,253.69,bus pass
+2026-08-09,travel,31.71,fuel
+2026-08-11,food,137.34,lunch
+2026-08-12,bills,1791.44,rent share
+2026-08-13,shopping,1396.07,electronics
+2026-08-13,other,488.58,stationery
+2026-08-14,food,307.8,coffee
+2026-08-15,bills,1755.32,phone recharge
+2026-08-15,food,325.58,lunch
+2026-08-16,other,432.12,stationery
+2026-08-16,food,371.46,coffee
+2026-08-17,bills,1768.38,phone recharge
+2026-08-19,food,164.89,lunch
+2026-08-19,other,153.98,medicine
+2026-08-20,other,277.38,misc
+2026-08-20,food,389.64,groceries
+2026-08-21,other,147.42,misc
+2026-08-21,shopping,583.96,amazon order
+2026-08-22,shopping,815.99,gift
+2026-08-22,other,111.24,misc
+2026-08-23,travel,165.58,bus pass
+2026-08-23,travel,39.59,fuel
+2026-08-23,shopping,1028.74,clothes
+2026-08-24,other,263.42,medicine
+2026-08-24,food,294.02,snacks
+2026-08-27,shopping,630.8,electronics
+2026-08-28,shopping,668.51,clothes
+2026-08-28,food,123.56,snacks
+2026-08-29,shopping,750.98,gift
+2026-08-29,shopping,815.64,electronics
+2026-08-29,shopping,497.3,amazon order
