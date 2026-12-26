@@ -1,59 +1,37 @@
-# Expense Tracker + Forecast
+﻿# Expense Tracker + Forecast
 
-A small end-to-end ML project: simulate a realistic daily expense dataset,
-explore spending patterns, and build a simple model to forecast future spend.
-
-## Why this project
-Most beginner ML repos jump straight to `model.fit()` on a clean Kaggle
-dataset. This project walks through the full pipeline instead — generating
-data, cleaning/aggregating it, visualizing patterns, engineering features,
-and evaluating a forecasting model — the same steps you'd use on any
-real-world tabular data.
+A beginner ML project that explores daily spending and forecasts the next day's total, using simulated data.
 
 ## Project structure
 ```
-expense-forecast/
-├── data/
-│   └── simulated_expenses.csv   # generated dataset (3 months of expenses)
-├── generate_simulated_data.py   # script that creates the dataset
-├── notebook.ipynb                # full analysis + forecasting pipeline
-└── README.md
+data/simulated_expenses.csv
+notebook.ipynb
+README.md
 ```
 
 ## Dataset
-`generate_simulated_data.py` creates ~3 months of realistic daily expenses
-across 5 categories (food, travel, shopping, bills, other), with:
-- More entries/spending on weekends
-- Category-specific amount ranges (e.g. bills > shopping > food)
-- Monthly recurring "rent" entries
-
-Regenerate it anytime with:
-```
-python generate_simulated_data.py
-```
+126 simulated expense entries from 1 June to 29 August 2026, across five categories: food, travel, shopping, bills and other.
 
 ## What the notebook covers
-1. Load and inspect the data
-2. Spending breakdown by category
-3. Daily spending trend over time
-4. Spending patterns by day of week
-5. Feature engineering (previous day's spend, 3-day rolling average, day of week)
-6. A simple linear regression model to forecast next-day spending
-7. Predicted vs. actual spend visualization
-8. Findings and possible improvements
+1. Data loading and checks
+2. Spending by category
+3. Daily trend and day-of-week patterns
+4. Features: previous day's spend, 3-day rolling average, day of week
+5. Linear regression with a chronological train/test split
+6. Predicted vs actual spend
 
-## Key takeaways
-- Bills and shopping dominate total spend, with weekend spikes in
-  discretionary categories like food and shopping.
-- A simple linear regression using recent spend history and day-of-week
-  gets reasonably close to actual values, but struggles on days with large
-  one-off purchases (e.g. rent, electronics) — a good example of where a
-  simple model's limitations show up.
+## Results
+- Shopping and bills are the largest categories, at about Rs 19,600 each.
+- Mean absolute error on the test period: **Rs 524.56**.
+- This error is large compared with average daily spend (about Rs 655), so the forecasts are not reliable.
 
-## Possible next steps
-- Add more features (e.g. "is it month-end", "is it a holiday")
-- Try a non-linear model (e.g. random forest) and compare performance
-- Swap in real personal spending data over a longer time period
+## Run it
+```bash
+pip install pandas numpy matplotlib scikit-learn notebook
+jupyter notebook notebook.ipynb
+```
 
-## Status
-✅ Complete — pipeline runs end-to-end on simulated data.
+## Next steps
+- Compare against a simple average baseline
+- Add a month-end or rent-day feature
+- Test on real spending data over a longer period
